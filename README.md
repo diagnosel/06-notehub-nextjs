@@ -10,7 +10,7 @@ Use Node.js 22.13 or later in the Node.js 22 release line.
 
 ```sh
 nvm use
-npm install
+npm ci
 cp .env.example .env.local
 ```
 
@@ -61,7 +61,7 @@ Verified on 2026-12-13 with Node.js 22.13.0:
 - Mobile (390 x 844) and desktop (1280 x 800) screenshots were inspected against the supplied GoIT styles. No horizontal overflow was found at widths of 320, 390, 768 and 1280 pixels. These are browser viewport checks, not physical device checks.
 - The normal real API flow had no console warnings, errors or unhandled errors. Fixture HTTP 503 responses were expected and were recorded separately.
 
-The first page load reported a missing favicon. A local app icon was added for the final build. Evidence is in ignored `output/playwright/notehub-next/2026-12-13/`. No existing notes were changed or deleted. Create/delete checks used browser API fixtures only.
+The first local page load reported a missing favicon. An app icon was added and returned HTTP 200 on the public deployment. Evidence is in ignored `output/playwright/notehub-next/2026-12-13/`. No existing notes were changed or deleted. Create/delete checks used browser API fixtures only.
 
 ## Sources
 
@@ -73,6 +73,10 @@ The first page load reported a missing favicon. A local app icon was added for t
 
 ## Publication
 
-Publish only under the personal GitHub owner `diagnosel` and personal Vercel scope `zendaya`. The personal repository was created and its owner was verified. Deployment verification is still in progress.
+[Source code](https://github.com/diagnosel/06-notehub-nextjs). [Open NoteHub](https://06-notehub-nextjs-six-flame.vercel.app).
+
+The repository belongs to the personal GitHub owner `diagnosel`. The Vercel project is in the personal scope `zendaya` and is connected to that repository.
+
+The public app was verified without sign-in on 2026-12-13. Home, notes and the app icon returned HTTP 200. The notes HTML included 12 server-rendered cards. All 22 read-only browser checks passed again on Vercel. Mobile and desktop screenshots were inspected, and no console warnings or errors were recorded. These deployed checks made no API writes.
 
 Submit the homework manually in the course portal. Wait at least 5 minutes after the last GitHub change before submitting, as required by the assignment.

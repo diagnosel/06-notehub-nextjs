@@ -23,8 +23,8 @@ Goal: complete homework 5 in a new `06-notehub-nextjs` project. Keep the previou
 - [x] Add the details server page, client view and error handling.
 - [x] Run formatting, lint, type and production build checks.
 - [x] Check the real app on narrow and desktop viewports. Check loading, errors and missing notes with browser fixtures where needed.
-- [ ] Save learning notes with actual verification results.
-- [ ] Publish only after confirming personal destinations. Verify the real links.
+- [x] Save learning notes with actual verification results.
+- [x] Publish only after confirming personal destinations. Verify the real links.
 
 ## Review focus
 
